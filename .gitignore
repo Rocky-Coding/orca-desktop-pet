@@ -1,0 +1,16 @@
+.DS_Store
+*.app/
+.build/
+桌宠助手源码/.build/
+DerivedData/
+__pycache__/
+*.pyc
+*.o
+*.dSYM/
+*.log
+.env
+.env.*
+*secret*
+*token*
+orca-companion/launchd/*.plist
+!orca-companion/launchd/*.plist.example

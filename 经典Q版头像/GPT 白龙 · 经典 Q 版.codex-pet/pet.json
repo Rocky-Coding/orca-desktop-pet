@@ -1,0 +1,20 @@
+{
+  "id": "gpt-bailong-classic-q",
+  "displayName": "GPT 白龙 · 经典 Q 版",
+  "description": "CrossPet 经典白龙，待机、书写、等你确认和完成各有一张状态图。原设 ZipZipPipe，限非商业使用。",
+  "spritesheetPath": "spritesheet.webp",
+  "frame": { "width": 640, "height": 640 },
+  "fps": 1,
+  "defaultAnimation": "idle",
+  "animations": {
+    "idle":          { "row": 0, "frames": 1 },
+    "running":       { "row": 1, "frames": 1 },
+    "waiting":       { "row": 2, "frames": 1 },
+    "review":        { "row": 3, "frames": 1 },
+    "jumping":       { "row": 4, "frames": 1 },
+    "running-left":  { "row": 5, "frames": 1 },
+    "running-right": { "row": 5, "frames": 1 },
+    "waving":        { "row": 6, "frames": 1 },
+    "failed":        { "row": 7, "frames": 1 }
+  }
+}
